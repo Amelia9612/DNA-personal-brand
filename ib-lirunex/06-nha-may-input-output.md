@@ -162,9 +162,9 @@ Bốn giai đoạn của E5, đổi cho hợp ngành:
   | Traffic thu trọn đời mỗi khách (16 $/lot) | 415 $ | 2,1 lần; chưa qua ngưỡng |
   | Hoa hồng 30 ngày đầu mỗi khách, cả dự án | 121 $ | 0,6 lần chi phí; Hormozi cần 2 lần để khách tự trả tiền giành khách kế tiếp |
   | Thời gian Traffic thu hồi chi phí | 2,7 tháng | |
-  | Vốn quảng cáo cần dự trữ cho 20 khách/tháng | 12.000 $ | 3 tháng ngân sách |
+  | Vốn quảng cáo cần dự trữ cho 20 khách/tháng | 12.000 $ | 3 tháng ngân sách; sàn gánh 3.000 $, Traffic 9.000 $ |
 
-- **Kết luận từ bảng trên:** nhà máy có lãi trên từng khách nhưng thu tiền chậm, nên tăng trưởng bị chặn bởi vốn chứ không phải bởi nhu cầu. 1.000 $ của sàn đủ để test, không đủ để chạy.
+- **Kết luận từ bảng trên:** nhà máy có lãi trên từng khách nhưng thu tiền chậm, nên tăng trưởng bị chặn bởi vốn chứ không phải bởi nhu cầu. 1.000 $ mỗi tháng của sàn nuôi được khoảng 5 khách nạp mỗi tháng; mức 20 khách cần thêm 3.000 $ mỗi tháng từ Traffic.
 - **Mở rộng theo B.A.C.O. của E5:** tăng Ngân sách trước; chạm trần hoặc vượt chi phí tối đa cho phép thì thêm Tệp khách; rồi thêm Kênh; cuối cùng mới thêm Offer. E5 khuyên nhân đôi ngân sách mỗi 3 ngày; với IB tôi khuyên mỗi 1–2 tuần, vì từ lead đến nạp tiền mất nhiều ngày.
 - **Điều kiện tăng ngân sách:** CPL trong ngưỡng, Setter vẫn phản hồi trong 15 phút, tỷ lệ lead đạt chuẩn không tụt.
 
