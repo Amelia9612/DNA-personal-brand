@@ -56,3 +56,71 @@ flowchart TD
 - Lead quá 15 phút chưa ai liên hệ thì tự động báo cho Lead dự án.
 - Lead bị Closer trả lại phải kèm lý do, để Setter và Traffic sửa tiêu chí lọc và mẫu quảng cáo.
 - Team không cầm tiền của khách, không giao dịch hộ, không cam kết lợi nhuận. Vi phạm là dừng hợp tác.
+
+## Mindmap bộ máy và luồng công việc
+
+```mermaid
+mindmap
+  root((Dự án IB Lirunex XAUUSD))
+    Lead dự án
+      Đối soát lot và hoa hồng với sàn
+      Trả hoa hồng cho Traffic và team
+      Họp số liệu hằng tuần
+      Quyết định tăng giữ hay dừng ngân sách
+      Chỉ số lot mỗi tháng và phần dự án giữ lại
+    Traffic
+      Làm nội dung và chạy quảng cáo
+      Giữ tài khoản quảng cáo dự phòng
+      Bàn giao lead trong CRM cho Setter
+      Chỉ số chi phí mỗi lead và tỷ lệ lead đạt chuẩn
+      Hưởng 28 đô mỗi lot
+    Setter
+      Liên hệ lead trong 15 phút
+      Hỏi 4 câu lọc và đặt lịch tư vấn
+      Bàn giao lead đạt chuẩn cho Closer
+      Chỉ số tỷ lệ liên hệ được và tỷ lệ đến hẹn
+    Closer
+      Tư vấn 1 kèm 1 và giải thích rủi ro
+      Hỗ trợ mở tài khoản và nạp lần đầu
+      Bàn giao khách đã nạp cho Onboarding
+      Chỉ số tỷ lệ chốt và deposit trung bình
+    Onboarding
+      Hướng dẫn 14 ngày đầu
+      Dạy khối lượng lệnh và cắt lỗ
+      Bàn giao khách đã có 5 lệnh cho chăm sóc
+      Chỉ số khách giao dịch trong 7 ngày
+    Chăm sóc sau nạp
+      Liên hệ định kỳ hằng tuần
+      Nhận diện khách sắp rời bỏ
+      Phản hồi chất lượng khách về Traffic
+      Chỉ số tỷ lệ rời bỏ và lot mỗi khách
+```
+
+## Cây phân cấp dạng text
+
+```
+DỰ ÁN IB LIRUNEX – XAUUSD VIỆT NAM
+├── LEAD DỰ ÁN (bạn)
+│   ├── Làm: đối soát lot với sàn, trả hoa hồng, họp số liệu, quyết định ngân sách
+│   └── Chỉ số: lot/tháng, phần dự án giữ lại, số tháng hoàn vốn mỗi khách
+├── 1. TRAFFIC (đối tác, 28 $/lot)
+│   ├── Làm: nội dung, chạy quảng cáo, giữ tài khoản dự phòng
+│   ├── Bàn giao cho Setter: lead trong CRM, có SĐT/Zalo và nguồn quảng cáo
+│   └── Chỉ số: số lead/ngày, chi phí mỗi lead, tỷ lệ lead đạt chuẩn
+├── 2. SETTER
+│   ├── Làm: liên hệ trong 15 phút, 4 câu lọc, đặt lịch, theo đuổi 5 lần/7 ngày
+│   ├── Bàn giao cho Closer: lead đạt chuẩn, lịch hẹn đã xác nhận
+│   └── Chỉ số: tỷ lệ liên hệ được, tỷ lệ đạt chuẩn, tỷ lệ đến hẹn
+├── 3. CLOSER
+│   ├── Làm: tư vấn 1–1, mở tài khoản, xác minh, nạp lần đầu
+│   ├── Bàn giao cho Onboarding: tài khoản dưới mã IB, tiền nạp đã ghi nhận
+│   └── Chỉ số: tỷ lệ mở tài khoản, tỷ lệ nạp, deposit trung bình
+├── 4. ONBOARDING
+│   ├── Làm: 14 ngày đầu – cài nền tảng, đặt lệnh, khối lượng, cắt lỗ
+│   ├── Bàn giao cho chăm sóc: khách tự đặt 5 lệnh, đã vào nhóm
+│   └── Chỉ số: khách giao dịch trong 7 ngày, còn hoạt động sau 30 ngày
+└── 5. CHĂM SÓC SAU NẠP
+    ├── Làm: liên hệ hằng tuần, xử lý nạp rút, kích hoạt lại khách ngừng
+    ├── Phản hồi về Traffic: chất lượng khách theo từng nguồn quảng cáo
+    └── Chỉ số: tỷ lệ rời bỏ/tháng, lot mỗi khách, tỷ lệ nạp thêm
+```
