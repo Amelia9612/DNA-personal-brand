@@ -26,7 +26,7 @@ flowchart LR
 ```mermaid
 flowchart TD
     L["LEAD DỰ ÁN (bạn)<br/>Số liệu, chia hoa hồng, làm việc với sàn"]
-    P["ĐỐI TÁC TRAFFIC<br/>28$/lot trên khách của mình"]
+    P["ĐỐI TÁC TRAFFIC<br/>Hưởng hoa hồng theo lot trên khách của mình"]
     S["SETTER<br/>khởi điểm 1 người"]
     C["CLOSER<br/>khởi điểm 1 người"]
     O["ONBOARDING / CSKH<br/>khởi điểm 1 người, có thể kiêm Closer"]
@@ -73,7 +73,7 @@ mindmap
       Giữ tài khoản quảng cáo dự phòng
       Bàn giao lead trong CRM cho Setter
       Chỉ số chi phí mỗi lead và tỷ lệ lead đạt chuẩn
-      Hưởng 28 đô mỗi lot
+      Hưởng hoa hồng theo lot
     Setter
       Liên hệ lead trong 15 phút
       Hỏi 4 câu lọc và đặt lịch tư vấn
@@ -103,7 +103,7 @@ DỰ ÁN IB LIRUNEX – XAUUSD VIỆT NAM
 ├── LEAD DỰ ÁN (bạn)
 │   ├── Làm: đối soát lot với sàn, trả hoa hồng, họp số liệu, quyết định ngân sách
 │   └── Chỉ số: lot/tháng, phần dự án giữ lại, số tháng hoàn vốn mỗi khách
-├── 1. TRAFFIC (đối tác, 28 $/lot)
+├── 1. TRAFFIC (đối tác, hưởng theo lot)
 │   ├── Làm: nội dung, chạy quảng cáo, giữ tài khoản dự phòng
 │   ├── Bàn giao cho Setter: lead trong CRM, có SĐT/Zalo và nguồn quảng cáo
 │   └── Chỉ số: số lead/ngày, chi phí mỗi lead, tỷ lệ lead đạt chuẩn

@@ -1,69 +1,74 @@
 # Tài liệu dự án cho người Lead
 
-> Số liệu trong tài liệu lấy từ kịch bản Cơ sở của `mo-hinh-ib-lirunex.xlsx`. Mức IB 40 $/lot, deposit và lot mỗi khách là giả định, chưa phải số thật của bạn.
+> Số liệu trong tài liệu lấy từ kịch bản Cơ sở của `mo-hinh-ib-lirunex.xlsx`. Mức IB 28 $/lot là số bạn cung cấp; deposit và lot mỗi khách là giả định, chưa phải số thật của bạn.
 
 ## 1. Tổng quan
 
 **Dự án làm gì:** xây một phễu khách mới cho XAUUSD tại Việt Nam, tách khỏi team 8 Sale hiện tại. Đối tác Traffic tạo lead, team online chuyển lead thành khách nạp tiền và giữ họ giao dịch.
 
-**Tiền đi thế nào (trên mỗi lot, với mức IB giả định 40 $):**
+**Tiền đi thế nào:** sàn trả tối đa 28 $/lot và đó là toàn bộ nguồn thu. Mức chia dưới đây là đề xuất của tôi, chưa chốt.
 
 | Dòng tiền | $/lot | Ghi chú |
 |---|---:|---|
-| Sàn trả cho dự án | 40,0 | Giả định, cần thay bằng số trong hợp đồng IB |
-| Đối tác Traffic | 28,0 | Chiếm 70% hoa hồng; Traffic tự chi quảng cáo sau 1.000 $ của sàn |
-| Setter + Closer + Onboarding (theo lot) | 6,0 | 1,5 + 3 + 1,5 |
-| Còn lại | 6,0 | Phải trả lương cứng 900 $/tháng và công cụ 150 $/tháng trước khi có lãi |
+| Sàn trả cho dự án | 28,0 | Mức tối đa, theo bạn cung cấp |
+| Đối tác Traffic | 16,0 | Chiếm 57%; Traffic tự chi quảng cáo sau 1.000 $ của sàn |
+| Setter + Closer + Onboarding (theo lot) | 5,0 | 1,25 + 2,5 + 1,25 |
+| Còn lại | 7,0 | Phải trả lương cứng 900 $/tháng và công cụ 150 $/tháng trước khi có lãi |
 
-Dự án cần 175 lot/tháng để hòa vốn chi phí cố định.
+Dự án cần 150 lot/tháng để hòa vốn chi phí cố định.
 
 **12 tháng đầu theo kịch bản Cơ sở:**
 
 | | Tháng 1 | Tháng 3 | Tháng 6 | Tháng 9 | Tháng 12 |
 |---|---:|---:|---:|---:|---:|
-| Ngân sách quảng cáo | 1.000 $ | 708 $ | 1.617 $ | 3.274 $ | 5.754 $ |
-| Lead | 167 | 118 | 245 | 430 | 674 |
-| Khách nạp mới | 5 | 3,5 | 7 | 13 | 20 |
-| Lot | 22 | 47 | 106 | 204 | 345 |
-| Dự án giữ lại trong tháng | −920 $ | −768 $ | −412 $ | −124 $ | +723 $ |
+| Ngân sách quảng cáo | 1.000 $ | 361 $ | 471 $ | 630 $ | 843 $ |
+| Lead | 167 | 60 | 79 | 105 | 140 |
+| Khách nạp mới | 5 | 1,8 | 2,4 | 3,2 | 4,2 |
+| Lot | 22 | 35 | 46 | 62 | 83 |
+| Traffic nhận | 346 $ | 553 $ | 742 $ | 992 $ | 1.326 $ |
+| Dự án giữ lại trong tháng | −899 $ | −808 $ | −726 $ | −616 $ | −470 $ |
 
-Dự án lỗ 9 tháng đầu, có lãi từ tháng 10, cả năm 1 âm khoảng 3.300 $. Năm 2 dương khoảng 30.000 $.
+Ở kịch bản Cơ sở, dự án lỗ suốt năm 1 (khoảng 8.300 $), gần hòa vốn trong năm 2 và có lãi từ tháng 19. Chỉ kịch bản Tham vọng có lãi sớm (từ tháng 4, năm 1 dương khoảng 32.000 $).
 
 ## 2. Những điểm tôi không đồng ý với kế hoạch hiện tại
 
-**28 $/lot để lại biên quá mỏng.**
-- Nếu sàn trả 32–34 $/lot, dự án lỗ trên từng lot và không khối lượng nào cứu được.
-- Ở 36 $/lot cần 525 lot/tháng mới hòa vốn; ở 40 $ cần 175 lot; ở 45 $ cần 96 lot.
-- Team nhận 6 $/lot nghĩa là ở tháng 6 mỗi người chỉ có khoảng 510 $/tháng gồm cả lương cứng. Mức này khó giữ Closer giỏi.
+**Không thể đưa cả 28 $/lot cho Traffic.**
 
-**Mục tiêu 1 triệu $/năm không khớp với 1.000 $ và phễu.**
-- 1.000 $ mang về khoảng 5 khách nạp và 22 lot trong tháng đầu, tức khoảng 600 $ cho Traffic.
-- Mốc 1 triệu $/năm cần khoảng 115 khách nạp mới mỗi tháng, 3.800 lead và 23.000–46.000 $ quảng cáo mỗi tháng.
-- Tự lớn từ 1.000 $ bằng tái đầu tư thì kịch bản Cơ sở chưa tới trong 24 tháng. Kịch bản Tham vọng chạm tốc độ này ở tháng 12.
+- 28 $ là toàn bộ số tiền sàn trả. Đưa hết cho Traffic thì Setter, Closer, Onboarding và dự án không còn nguồn thu, và bạn phải trả team bằng tiền túi.
+- Phương án đó chỉ đứng được khi Traffic tự trả team từ 28 $ của họ, tức thực chất Traffic là chủ dự án.
 
-**Hai mục tiêu đang trùng nhau.** Mốc 3.000 lot/tháng của dự án bằng đúng khối lượng Traffic cần cho 1 triệu $. Ở mức đó dự án giữ khoảng 15.000 $/tháng trong khi Traffic nhận 83.000 $.
+**28 $ quá chật cho ba bên cộng tiền quảng cáo.**
 
-**Mốc 50 khách/tháng cho 3.000 lot đòi 60 lot trọn đời mỗi khách.** Kịch bản Cơ sở chỉ ra 26 lot. Muốn giữ mốc 50 khách thì deposit trung bình phải khoảng 1.400 $; còn giữ deposit 600 $ thì cần khoảng 115 khách mới mỗi tháng.
+- Với Traffic 16 $, mỗi khách nạp mang về cho Traffic khoảng 415 $ trọn đời trên chi phí 200 $, tức 2,1 lần. Đủ sống nhưng tăng trưởng chậm: sau 12 tháng mới chi được khoảng 840 $ quảng cáo mỗi tháng.
+- Team nhận 5 $/lot nghĩa là ở tháng 6 mỗi người chỉ có khoảng 380 $/tháng gồm cả lương cứng.
+- Tăng phần Traffic lên 20 $ thì dự án cần 350 lot/tháng mới hòa vốn; giảm xuống 12 $ thì quảng cáo chỉ còn lãi 1,6 lần và Traffic khó có động lực.
+
+**Mục tiêu 1 triệu $/năm cho Traffic không khớp.**
+
+- Ở 16 $/lot, 1 triệu $ cần 5.208 lot/tháng: khoảng 200 khách nạp mới, 6.700 lead và 40.000–80.000 $ quảng cáo mỗi tháng ở kịch bản Cơ sở.
+- 1.000 $ của sàn mang về khoảng 5 khách nạp và 22 lot trong tháng đầu, tức khoảng 350 $ cho Traffic.
+- Không kịch bản nào chạm mốc này trong 24 tháng. Kịch bản Tham vọng đạt tốc độ khoảng 728.000 $/năm ở tháng 24.
+
+**Mốc 50 khách/tháng cho 3.000 lot đòi 60 lot trọn đời mỗi khách.** Kịch bản Cơ sở chỉ ra 26 lot. Muốn giữ mốc 50 khách thì deposit trung bình phải khoảng 1.400 $; còn giữ deposit 600 $ thì cần khoảng 115 khách mới mỗi tháng. Ở 3.000 lot/tháng, Traffic nhận 576.000 $/năm và dự án giữ khoảng 17.000 $/tháng.
 
 **Chưa ai chịu tiền quảng cáo sau 1.000 $.** Mô hình giả định Traffic tái đầu tư 70% thu nhập. Nếu bạn ấy không đồng ý, dự án dừng ở tháng 2.
 
 ### Phương án điều chỉnh tôi đề xuất
 
-1. **Chia theo bậc khối lượng**, tính trên lot mỗi tháng của khách từ Traffic:
+1. **Chia 28 $ theo bậc khối lượng**, tính trên lot mỗi tháng của khách từ Traffic:
 
-   | Lot/tháng | Traffic nhận | Dự án còn lại sau team biến đổi (IB 40 $) |
-   |---|---:|---:|
-   | Dưới 300 | 22 $ | 12 $ |
-   | 300–1.000 | 25 $ | 9 $ |
-   | Trên 1.000 | 28 $ | 6 $ |
+   | Lot/tháng | Traffic | Team theo lot | Còn lại cho lương cứng và dự án |
+   |---|---:|---:|---:|
+   | Dưới 1.500 | 16 $ | 5 $ | 7 $ |
+   | Từ 1.500 | 18 $ | 5 $ | 5 $ |
 
-   Ở 22 $/lot, Traffic vẫn thu khoảng 570 $ trọn đời mỗi khách trên chi phí 200 $, tức 2,9 lần.
-2. **Có thời hạn theo khách:** mức đầy đủ trong 12 tháng đầu của mỗi khách, sau đó giảm một nửa. Lý do: sau tháng 12 khách còn lại là nhờ chăm sóc, không còn nhờ quảng cáo.
-3. **Gắn với khách còn hoạt động:** chỉ tính lot của tài khoản đã xác minh và có nạp thật; lot bị sàn loại thì trừ lại ở kỳ sau.
-4. **Ghi rõ bằng văn bản:** ai chi quảng cáo, ai sở hữu tài khoản quảng cáo, trang và dữ liệu lead, và điều gì xảy ra với hoa hồng khi một bên dừng hợp tác.
-5. **Xem lại sau 90 ngày** bằng số thật, trước khi cam kết dài hạn.
-
-Nếu mức IB thật của bạn từ 45 $ trở lên, 28 $ cố định chấp nhận được và chỉ cần điều 2–5.
+   Khi khối lượng lớn, chi phí cố định đã được trang trải nên dự án nhường thêm cho Traffic được.
+2. **Giảm chi phí cố định giai đoạn đầu:** 3 tháng đầu chỉ 2 người (Closer kiêm Onboarding), hoặc bạn tự làm Closer. Mỗi người bớt đi giảm 300 $/tháng và kéo điểm hòa vốn từ 150 xuống 107 lot.
+3. **Xin sàn hỗ trợ quảng cáo theo kết quả** thay vì xin tăng mức IB: ví dụ sàn tài trợ tiếp một khoản cho mỗi khách nạp đạt chuẩn. Vì mức IB đã chạm trần, đây là cách duy nhất để có thêm tiền vào phễu.
+4. **Có thời hạn theo khách:** Traffic hưởng mức đầy đủ trong 12 tháng đầu của mỗi khách, sau đó giảm một nửa.
+5. **Gắn với khách còn hoạt động:** chỉ tính lot của tài khoản đã xác minh và có nạp thật; lot bị sàn loại thì trừ lại ở kỳ sau.
+6. **Ghi rõ bằng văn bản:** ai chi quảng cáo, ai sở hữu tài khoản quảng cáo, trang và dữ liệu lead, và điều gì xảy ra với hoa hồng khi một bên dừng hợp tác.
+7. **Xem lại sau 90 ngày** bằng số thật, trước khi cam kết dài hạn.
 
 ## 3. Việc của Lead
 
@@ -71,7 +76,7 @@ Nếu mức IB thật của bạn từ 45 $ trở lên, 28 $ cố định chấp
 
 | Ngày | Việc | Kết quả phải có |
 |---|---|---|
-| 1 | Lấy bằng văn bản từ sàn: mức IB vàng theo loại tài khoản, lot nào bị loại, kỳ thanh toán | Điền được ô nền vàng C5 trong sheet `GiaDinh` |
+| 1 | Lấy bằng văn bản từ sàn: mức IB 28 $ áp dụng cho loại tài khoản nào, lot nào bị loại, kỳ thanh toán | Xác nhận được ô C5 trong sheet `GiaDinh` |
 | 1–2 | Chốt với Traffic: bậc chia, ai chi quảng cáo sau 1.000 $, quyền sở hữu tài khoản và dữ liệu | Thỏa thuận một trang, hai bên ký |
 | 2 | Gửi sàn bản đề xuất 1.000 $ (`05-de-xuat-ngan-sach-1000usd.md`) | Sàn duyệt ngân sách và mẫu quảng cáo |
 | 2–3 | Dựng CRM (bảng tính chung là đủ lúc đầu) với các cột: nguồn, thời điểm vào, người phụ trách, trạng thái, deposit, lot | Mọi lead đều lần được từ quảng cáo đến lot |
@@ -102,7 +107,7 @@ Bảng trách nhiệm, điều kiện bàn giao và chỉ số nằm ở `03-so-
 | Closer | Tư vấn theo lịch; theo sát khách đã mở tài khoản chưa nạp | Báo cáo lý do khách từ chối |
 | Onboarding | Liên hệ khách mới nạp trong 24 giờ; kiểm tra ai chưa đặt lệnh sau 3 ngày | Danh sách khách có dấu hiệu rời bỏ; gọi kích hoạt lại |
 
-**Nhân sự theo quy mô (kịch bản Cơ sở):** 3 người đến tháng 8, 4 người từ tháng 9, khoảng 10 người vào cuối năm 2. Ba tháng đầu có thể để Closer kiêm Onboarding để giảm 300 $ chi phí cố định mỗi tháng.
+**Nhân sự theo quy mô:** kịch bản Cơ sở chỉ cần 3 người trong cả 24 tháng; kịch bản Tham vọng cần 8 người vào tháng 12 và 12 người vào tháng 18. Ba tháng đầu có thể để Closer kiêm Onboarding để giảm 300 $ chi phí cố định mỗi tháng.
 
 ## 5. Điểm nghẽn và rủi ro
 

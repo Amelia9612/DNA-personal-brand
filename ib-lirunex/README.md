@@ -1,8 +1,8 @@
 # Dự án IB Lirunex – XAUUSD Việt Nam
 
-Bộ tài liệu thiết kế bộ máy và mô hình tài chính cho dự án IB có đối tác Traffic nhận 28 $/lot.
+Bộ tài liệu thiết kế bộ máy và mô hình tài chính cho dự án IB, với mức sàn trả tối đa 28 $/lot.
 
-> Toàn bộ là mô phỏng trên giả định, không phải cam kết thu nhập. Ba con số chưa có số thật và đang là giả định: mức IB sàn trả (40 $/lot), deposit trung bình, số lot mỗi khách mỗi tháng.
+> Toàn bộ là mô phỏng trên giả định, không phải cam kết thu nhập. Mức chia 28 $ (Traffic 16 $, team 5 $, còn lại 7 $) là đề xuất. Deposit trung bình và số lot mỗi khách mỗi tháng là giả định, chưa có số thật.
 
 | # | Sản phẩm | File |
 |---|---|---|
@@ -16,4 +16,4 @@ Bộ tài liệu thiết kế bộ máy và mô hình tài chính cho dự án I
 
 - Sheet `GiaDinh`: nơi duy nhất cần sửa. Ô chữ xanh là đầu vào; ô nền vàng là giả định quan trọng nhất.
 - Sheet `KB_ThanTrong`, `KB_CoSo`, `KB_ThamVong`: phễu, ba dòng tiền, thu nhập Traffic và nhân sự theo từng tháng.
-- Sheet `TongHop`: so sánh 3 kịch bản, tính ngược phễu, độ nhạy theo mức IB và hai biểu đồ.
+- Sheet `TongHop`: so sánh 3 kịch bản, tính ngược phễu, độ nhạy theo mức chia cho Traffic và hai biểu đồ.
