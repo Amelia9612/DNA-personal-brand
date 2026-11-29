@@ -1,0 +1,19 @@
+# Dự án IB Lirunex – XAUUSD Việt Nam
+
+Bộ tài liệu thiết kế bộ máy và mô hình tài chính cho dự án IB có đối tác Traffic nhận 28 $/lot.
+
+> Toàn bộ là mô phỏng trên giả định, không phải cam kết thu nhập. Ba con số chưa có số thật và đang là giả định: mức IB sàn trả (40 $/lot), deposit trung bình, số lot mỗi khách mỗi tháng.
+
+| # | Sản phẩm | File |
+|---|---|---|
+| 1 | Mô hình nguồn thu IB (bảng tính, 24 tháng, 3 kịch bản) | [`mo-hinh-ib-lirunex.xlsx`](mo-hinh-ib-lirunex.xlsx) |
+| 2 | Thu nhập đối tác Traffic theo 3 kịch bản, kèm biểu đồ | [`02-thu-nhap-traffic-3-kich-ban.md`](02-thu-nhap-traffic-3-kich-ban.md) |
+| 3 | Sơ đồ bộ máy và luồng công việc (Mermaid) | [`03-so-do-bo-may.md`](03-so-do-bo-may.md) |
+| 4 | Tài liệu dự án cho người Lead, gồm phản biện và rủi ro | [`04-tai-lieu-du-an-cho-lead.md`](04-tai-lieu-du-an-cho-lead.md) |
+| 5 | Đề xuất xin sàn 1.000 $ ngân sách quảng cáo | [`05-de-xuat-ngan-sach-1000usd.md`](05-de-xuat-ngan-sach-1000usd.md) |
+
+## Cách dùng bảng tính
+
+- Sheet `GiaDinh`: nơi duy nhất cần sửa. Ô chữ xanh là đầu vào; ô nền vàng là giả định quan trọng nhất.
+- Sheet `KB_ThanTrong`, `KB_CoSo`, `KB_ThamVong`: phễu, ba dòng tiền, thu nhập Traffic và nhân sự theo từng tháng.
+- Sheet `TongHop`: so sánh 3 kịch bản, tính ngược phễu, độ nhạy theo mức IB và hai biểu đồ.
