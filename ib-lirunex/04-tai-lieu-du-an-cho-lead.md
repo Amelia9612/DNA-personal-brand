@@ -41,7 +41,7 @@ Dự án lỗ 9 tháng đầu, có lãi từ tháng 10, cả năm 1 âm khoảng
 - Mốc 1 triệu $/năm cần khoảng 115 khách nạp mới mỗi tháng, 3.800 lead và 23.000–46.000 $ quảng cáo mỗi tháng.
 - Tự lớn từ 1.000 $ bằng tái đầu tư thì kịch bản Cơ sở chưa tới trong 24 tháng. Kịch bản Tham vọng chạm tốc độ này ở tháng 12.
 
-**Hai mục tiêu đang trùng nhau.** Mốc 3.000 lot/tháng của dự án bằng đúng khối lượng Traffic cần cho 1 triệu $. Ở mức đó dự án giữ khoảng 17.000 $/tháng trong khi Traffic nhận 83.000 $.
+**Hai mục tiêu đang trùng nhau.** Mốc 3.000 lot/tháng của dự án bằng đúng khối lượng Traffic cần cho 1 triệu $. Ở mức đó dự án giữ khoảng 15.000 $/tháng trong khi Traffic nhận 83.000 $.
 
 **Mốc 50 khách/tháng cho 3.000 lot đòi 60 lot trọn đời mỗi khách.** Kịch bản Cơ sở chỉ ra 26 lot. Muốn giữ mốc 50 khách thì deposit trung bình phải khoảng 1.400 $; còn giữ deposit 600 $ thì cần khoảng 115 khách mới mỗi tháng.
 
